@@ -22,6 +22,9 @@ print(f'Standard Deviation: {crime_dataframe["ViolentCrimesPerPop"].std()}')
 print(f'Minimum Value: {crime_dataframe["ViolentCrimesPerPop"].min()}')
 print(f'Maximum Value: {crime_dataframe["ViolentCrimesPerPop"].max()}')
 
-#The mean (0.4412) is higher than the median (0.39) which suggests that the data set is right skewed. Larger values
-# and outliers increase the value of the mean, whereas the median is unaffected since it only depends on the midpoint
-# of the data set.
+#The mean (0.4412) is higher than the median (0.39) which suggests that the data set is right skewed. This means there
+# are some communities with higher crime rates pulling the mean upward while most values are on the lower end.
+
+# If there are extreme values in the data set the mean is affected more than the median. The mean is more affected by extreme values
+# because it adds up all the values, so outliers directly change the total. The median only looks at the middle value
+# when data is sorted, so extreme values don't affect it as much which makes it more reliable when there are outliers.
